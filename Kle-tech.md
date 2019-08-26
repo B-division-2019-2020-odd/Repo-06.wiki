@@ -5,6 +5,6 @@ A new vision to engineering
 
 |Roll no.|Name|DOB|
 |--|--|--|
-|01|Tanvi|12-03-2001|
+|202|Tanvi|12-03-2001|
 
 (College website) (http://kletech.ac.in)
