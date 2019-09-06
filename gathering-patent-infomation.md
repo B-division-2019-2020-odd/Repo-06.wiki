@@ -23,4 +23,24 @@ Back ground of the project:The system is designed in a way that it can clean bot
 *Testing
 *conclusion
 
+|Sl. no|component|material|
+|--|----|-----|
+|1|Rack|Mild steel|
+|2|Board|wooden|
+|3|rollers|Pulley wheels|
+|4|duster|Spongy material|
+|5|D.C motors|150 -rpm|
+|6|indicators|Sensors|
+|7|screws|metal|
 
+|observations|requirements|
+|-----|-------|
+|Weight of the machine|Approximately 1 kg|
+|Size|Consists of 2 parts each of 2 feet|
+|Budget of the given project|Rs 4000/-|
+|Mode of the machine|portable|
+
+
+
+
+ 
