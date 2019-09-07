@@ -14,7 +14,7 @@
 
 |Questions|answers|objectives|functions|constraints|
 |----------|--------|--|--|--|
-|What is the size of machine?|4*4 feet|   |  |y|
+|What is the size of machine?|6*4 feet|   |  |y|
 |What is mode of operation of machine?|	automatic|y|  |  |		
 |What is the time taken for the task completion?|Approximately 5 min|  |y|  |	
 |What is the cost of machine?|Nearly Rs.4000-5000|  |  |y|
