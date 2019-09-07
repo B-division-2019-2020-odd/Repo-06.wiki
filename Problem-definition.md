@@ -1,11 +1,16 @@
 # Problem definition
-Design a white board cleaner that is used to clean the white board automatically.
-The objective is to reduce the man power involved in cleaning in white board. Through the increase of smart boards have increased the need for these automated white boards has rapidly grown. The white board operate analogously to the chalkboard in that they allow markings are made. In later 1980’s these automatic white boards cleaners started existing in the market. They were also called (marker boards) The first white board cleaner was very expensive and was not affordable by everyone so the new experiments began making the white board as simply and cheaper as possible.
-Case study
-Need statement: white board cleaner
-Clients:
-Designers:
-Users:
+## Design a white board cleaner that is used to clean the white board automatically.
+## The objective is to reduce the man power involved in cleaning in white board. Through the increase of smart boards have increased the need for these automated white boards has rapidly grown. The white board operate analogously to the chalkboard in that they allow markings are made. In later 1980’s these automatic white boards cleaners started existing in the market. They were also called (marker boards) The first white board cleaner was very expensive and was not affordable by everyone so the new experiments began making the white board as simply and cheaper as possible.
+
+## Case study
+
+## Need statement: white board cleaner
+
+## Clients:
+
+## Designers:
+
+## users:
 
 |Questions|answers|objectives|functions|constraints|
 |----------|--------|--|--|--|
@@ -25,9 +30,9 @@ Users:
 |What is the shape of the given machine?|rectangular|  |  |y|			
 |Is the machine portable and easy to use?|portable| y|	
 
-Problem version 1.1: Based on requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must b safe to use.
+## Problem version 1.1: Based on requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must b safe to use.
 
-Problem definition version 1.2: Based on the requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must be safe to use. The shape and size of the machine should be rectangular and 4*4 feet respectively. The budget of the machine should not exceed 5000 rupees. The weight of the machine should b 1 kg and warranty of the machine should be 1 year.
+## Problem definition version 1.2: Based on the requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must be safe to use. The shape and size of the machine should be rectangular and 4*4 feet respectively. The budget of the machine should not exceed 5000 rupees. The weight of the machine should b 1 kg and warranty of the machine should be 1 year.
 
 ## Problem definition version 1.3: on the requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must be safe to use. The shape and size of the machine should be rectangular and 4*4 feet respectively. The budget of the machine should not exceed 5000 rupees. The weight of the machine should b 1 kg and warranty of the machine should be 1 year. The machine should perform the task of cleaning the white board within 5 minutes. The machine should indicate the end of the task with a buzzer. 
 
