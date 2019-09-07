@@ -40,6 +40,10 @@ Back ground of the project:The system is designed in a way that it can clean bot
 |Budget of the given project|Rs 4000/-|
 |Mode of the machine|portable|
 
+Conclusions: using these automated devices the technology as well as the economical development takes place. The evolution of these automated white board cleaners can help in better teaching experience leading the welfare of the nation.
+
+
+
 
 
 
