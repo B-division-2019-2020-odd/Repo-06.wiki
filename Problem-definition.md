@@ -30,6 +30,42 @@
 |What is the shape of the given machine?|rectangular|  |  |y|			
 |Is the machine portable and easy to use?|portable| y|	
 
+|Sl.no|Observation from survey|requirements|
+|--|------|-----|
+|1|Weight of the machine|Should not exceed 1kg|
+|2|Cost of the machine|Should be b/w Rs.4000-5000|
+|3|Shape of the machine|rectangular|
+|4|Size of the machine|4*4 feet|
+|5|Mode of operation|automatic|
+
+ ### Identifying clients objectives
+
+|Sl.no|	objectives|
+|--|-----|
+|1|mode of operation of machine|
+|2|source of energy|
+|3|user friendly|
+|4|backup systems|
+|5|portable , easy to use|
+|6|Safe to use|
+	
+
+|Objectives|safety|affordable|User friendly| 
+|---|---|---|---|
+|Safety|****1|1|
+|Affordable|0|****|1|
+|User friendly|0|0|****|
+
+###  Objectives
+
+|mode of operation of machine|
+|------|
+| source of energy|
+|user friendly| 
+|backup systems|
+|portable , easy to use|
+|Safe to use|
+
 ## Problem version 1.1: Based on requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must b safe to use.
 
 ## Problem definition version 1.2: Based on the requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must be safe to use. The shape and size of the machine should be rectangular and 4*4 feet respectively. The budget of the machine should not exceed 5000 rupees. The weight of the machine should b 1 kg and warranty of the machine should be 1 year.
