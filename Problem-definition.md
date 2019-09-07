@@ -23,4 +23,14 @@ Users:
 |Does it contain any backup systems?|yes|y|		
 |Machine warranty?|1 year|  |  |y|			
 |What is the shape of the given machine?|rectangular|  |  |y|			
-|Is the machine portable and easy to use?|portable| y|		
+|Is the machine portable and easy to use?|portable| y|	
+
+Problem version 1.1: Based on requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must b safe to use.
+
+Problem definition version 1.2: Based on the requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must be safe to use. The shape and size of the machine should be rectangular and 4*4 feet respectively. The budget of the machine should not exceed 5000 rupees. The weight of the machine should b 1 kg and warranty of the machine should be 1 year.
+
+## Problem definition version 1.3: on the requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must be safe to use. The shape and size of the machine should be rectangular and 4*4 feet respectively. The budget of the machine should not exceed 5000 rupees. The weight of the machine should b 1 kg and warranty of the machine should be 1 year. The machine should perform the task of cleaning the white board within 5 minutes. The machine should indicate the end of the task with a buzzer. 
+
+
+
+	
