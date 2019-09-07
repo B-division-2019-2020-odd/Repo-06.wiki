@@ -1,3 +1,11 @@
+# Problem definition
+Design a white board cleaner that is used to clean the white board automatically.
+The objective is to reduce the man power involved in cleaning in white board. Through the increase of smart boards have increased the need for these automated white boards has rapidly grown. The white board operate analogously to the chalkboard in that they allow markings are made. In later 1980’s these automatic white boards cleaners started existing in the market. They were also called (marker boards) The first white board cleaner was very expensive and was not affordable by everyone so the new experiments began making the white board as simply and cheaper as possible.
+Case study
+Need statement: white board cleaner
+Clients:
+Designers:
+Users:
 
 |Questions|answers|objectives|functions|constraints|
 |----------|--------|--|--|--|
