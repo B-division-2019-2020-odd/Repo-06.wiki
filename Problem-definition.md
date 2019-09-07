@@ -71,7 +71,25 @@
 
 ## Problem version 1.1: Based on requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must b safe to use.
 
+### Constraints
+
+|Sl. no|Constraints|
+|--|----|
+|1|Size and shape|
+|2|cost|
+|3|weight|
+|4|warranty|
+
 ## Problem definition version 1.2: Based on the requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must be safe to use. The shape and size of the machine should be rectangular and 4*4 feet respectively. The budget of the machine should not exceed 5000 rupees. The weight of the machine should b 1 kg and warranty of the machine should be 1 year.
+
+### Establish functions
+
+|Sl.no|functions|
+|--|----|
+|1|Task of the machine|
+|2|Time taken for task completion| 
+|3|Indicators| 
+
 
 ## Problem definition version 1.3: on the requirements of the client design a machine which is user friendly and source of energy is electricity. The machine must be provided with backup systems. The machine should be portable and easy to use and mode of operation of the machine must be automatic and must be safe to use. The shape and size of the machine should be rectangular and 4*4 feet respectively. The budget of the machine should not exceed 5000 rupees. The weight of the machine should b 1 kg and warranty of the machine should be 1 year. The machine should perform the task of cleaning the white board within 5 minutes. The machine should indicate the end of the task with a buzzer. 
 
