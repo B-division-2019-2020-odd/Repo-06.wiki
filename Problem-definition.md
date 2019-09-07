@@ -30,6 +30,7 @@
 |What is the shape of the given machine?|rectangular|  |  |y|			
 |Is the machine portable and easy to use?|portable| y|	
 
+
 |Sl.no|Observation from survey|requirements|
 |--|------|-----|
 |1|Weight of the machine|Should not exceed 1kg|
@@ -37,6 +38,7 @@
 |3|Shape of the machine|rectangular|
 |4|Size of the machine|4*4 feet|
 |5|Mode of operation|automatic|
+
 
  ### Identifying clients objectives
 
@@ -55,6 +57,7 @@
 |Safety|****1|1|
 |Affordable|0|****|1|
 |User friendly|0|0|****|
+
 
 ###  Objectives
 
