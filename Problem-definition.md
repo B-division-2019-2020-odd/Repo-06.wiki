@@ -28,19 +28,19 @@
 |Sl.no|Observation from survey|requirements|
 |--|------|-----|
 |1|Cost of the machine|b/w Rs.4000-5000|
-|2|Shape of the machine|rectangular|
+|2|Shape of the machine|Rectangular|
 |3|Size of the machine|2*3 feet|
-|4|Mode of operation|automatic|
-|5|mobility of the machine|portable|
+|4|Mode of operation|Automatic|
+|5|Mobility of the machine|Portable|
 
  ### Identifying clients objectives
 
 |Sl.no|	objectives|
 |--|-----|
-|1|battery operated|
-|2|user friendly|
-|3|portable|
-|4|automatic|
+|1|Battery operated|
+|2|User friendly|
+|3|Portable|
+|4|Automatic|
 	
 ## PCC
 
@@ -56,10 +56,10 @@
 
 |sl.no.|objectives|
 |--|-----|
-|1|automatic|
-|2|portable|
-|3|battery operated|
-|4|user friendly| 
+|1|Automatic|
+|2|Portable|
+|3|Battery operated|
+|4|User friendly| 
 
 
 
@@ -70,7 +70,7 @@
 |Sl. no|Constraints|
 |--|----|
 |1|2*3 feet|
-|2|rectangular|
+|2|Rectangular|
 |3|Rs.4000-5000|
 
 ## Problem definition version 1.2:Design an automated machine which is portable.The machine should be battery operated and the machine must be user friendly.The shape and size of the machine should be rectangular and 2*3 feet respectively. The budget of the machine should not exceed 5000 rupees. 
@@ -79,9 +79,9 @@
 
 |Sl.no|functions|
 |--|----|
-|1|time taken is 2 min| 
-|2|buzzer|
-|3|liquids agents| 
+|1|Time taken is 2 min| 
+|2|Buzzer|
+|3|Liquids agents| 
 
 
 ## Problem definition version 1.3: Design an automated machine which is portable.The machine should be battery operated and the machine must be user friendly.The shape and size of the machine should be rectangular and 2*3 feet respectively. The budget of the machine should not exceed 5000 rupees. The machine performs its task of cleaning the white board within 2 minutes.The machine indicates the end of the task with a buzzer.The machine also uses some cleaning agents to clean the white board. 
