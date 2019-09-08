@@ -10,7 +10,7 @@
 
 ## Designers:ROYAL GROUP 6
 
-## users:Company employees
+## Users:Company employees
 
 |Questions|answers|objectives|functions|constraints|
 |----------|--------|--|--|--|
