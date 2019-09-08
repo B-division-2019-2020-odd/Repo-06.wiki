@@ -15,14 +15,14 @@
 |Questions|answers|objectives|functions|constraints|
 |----------|--------|--|--|--|
 |What is the size of machine?|2*3 feet|   |  |y|
-|What is mode of operation of machine?|	automatic|y|  |  |		
+|What is mode of operation of machine?|	Automatic|y|  |  |		
 |What is the time taken for the task completion?|Approximately 2 min|  |y|  |	
 |What is the cost of machine?|Nearly Rs.4000-5000|  |  |y|
-|What is source of energy?|battery operated|y|  |  |		
+|What is source of energy?|Battery operated|y|  |  |		
 |Is the machine user friendly?|yes|y|  |  |		
 |Are indicators used in machine?|yes|  |y|	
-|What is the shape of the given machine?|rectangular|  |  |y|			
-|Is the machine portable and easy to use?|portable| y|	
+|What is the shape of the given machine?|Rectangular|  |  |y|			
+|Is the machine portable and easy to use?|Portable| y|	
 |Any liquid agents used|cleaning liquids|  |y|
 
 |Sl.no|Observation from survey|requirements|
