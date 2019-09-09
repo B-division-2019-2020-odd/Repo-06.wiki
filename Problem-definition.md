@@ -6,17 +6,14 @@
 
 ## Need statement: white board cleaner
 
-## Clients: 
-### Kushal
- 
-### Sharanbasappa
+## Clients:  
+### Kushal  
+ ### Sharanbasappa
 
 
-## Designers:
-
-### Lingakshi
-
-### Tanvi
+## Designers:  
+ ### Lingakshi 
+   ### Tanvi
 
 ## Users:Company employees
 
