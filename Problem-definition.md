@@ -9,13 +9,13 @@
 ## Clients: K.L.E company
 
 ## Designers:ROYAL GROUP 6
-kushal
+Kushal
  
-sharana
+Sharanbasappa
 
-lingashi
+Lingakshi
 
-tanvi
+Tanvi
 
 ## Users:Company employees
 
