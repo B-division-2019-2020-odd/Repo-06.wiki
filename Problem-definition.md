@@ -1,6 +1,6 @@
 # Problem definition
 ## Design a white board cleaner that is used to clean the white board automatically.
-## The objective is to reduce the man power involved in cleaning in white board. Through the increase of smart boards have increased the need for these automated white boards has rapidly grown. The white board operate analogously to the chalkboard in that they allow markings are made. In later 1980’s these automatic white boards cleaners started existing in the market. They were also called (marker boards) The first white board cleaner was very expensive and was not affordable by everyone so the new experiments began making the white board as simply and cheaper as possible.
+## The objective of the machine is to reduce the man power involved in cleaning in white board. The increase of smart boards have increased the need for these automated white boards.The white board operate having some strong automated mechanism behind it.In later 1980’s these automatic white boards cleaners started existing in the market.They were also called (marker boards) The first white board cleaner was very expensive and was not affordable by everyone so the new experiments began making the white board as simply and cheaper as possible.
 
 ## Case study
 
@@ -25,15 +25,16 @@ Tanvi
 |What is the size of machine?|2*0.5 feet|   |  |y|
 |What is mode of operation of machine?|	Automatic|y|  |  |		
 |What is the time taken for the task completion?|Approximately 2 min|  |y|  |	
-|What is the cost of machine?|Nearly Rs.5000|  |  |y|
+|What is the cost of machine?|Rs.5000|  |  |y|
 |Is there any magnetic components in machine |magnetic dusters|y|  |  |		
 |Is the machine user friendly?|yes|y|  |  |		
 |Are indicators used in machine?|yes|  |y|	
 |What is the shape of the given machine?|Rectangular|  |  |y|			
-|Is the machine portable and easy to use?|Portable| y|	
+|Is the machine portable|Portable| y|	
 |Any liquid agents used|cleaning liquids|  |y|
 |what task is performed by the machine|cleaning the white board|  |y|
 |what is the material used in the machine designing|wooden material|  |  |y|
+|Is device maintenance easy|yes|y|
 
 
 |Sl.no|Observation from survey|requirements|  
@@ -49,18 +50,18 @@ Tanvi
 
 |Sl.no|	objectives|
 |--|-----|
-|1|Magnetic dusters|
+|1|easy maintenance|
 |2|User friendly|
 |3|Portable|
 |4|Automatic|
 	
 ## PCC
 
-|Objectives|automatic|portable|magnetic dusters|User friendly|score|
+|Objectives|automatic|portable|easy maintenance|User friendly|score|
 |---|---|---|---|---|---|
 |automatic|****|1|1|1|3|
 |portable|0|****|1|1|2|
-|magnetic dusters|0|0|****|1|1|
+|easy maintenance|0|0|****|1|1|
 |User friendly|0|0|0|****|0|
 
 
@@ -75,7 +76,7 @@ Tanvi
 
 
 
-## Problem version 1.1: Design an automated machine which is portable.The machine should be using the magnetic dusters  and the machine must be user friendly
+## Problem version 1.1: Design an automated machine which is portable.The machine should be easily maintainable and must be user friendly
 
 ### Constraints
 
@@ -85,8 +86,9 @@ Tanvi
 |2|The shape of the machine should be Rectangular in shape|
 |3|The budget should not exceed Rs.5000|
 |4|The material used for the outer body of the machine must be Wooden material|
+|5|the magnetic dusters are used in cleaning mechanism| 
 
-## Problem definition version 1.2:Design an automated machine which is portable.The machine should be using magnetic dusters and the machine must be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should not exceed 5000 rupees.The outer body of the machine should be made by wooden material so that it provides insulation for the users. 
+## Problem definition version 1.2:Design an automated machine which is portable.The machine should be easy to maintain  and the machine must be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should not exceed 5000 rupees.The outer body of the machine should be made by wooden material so that it provides insulation for the users.The magnetic dusters must be made used for efficient cleaning.
 
 ### Establish functions
 
@@ -98,7 +100,7 @@ Tanvi
 |4|some Liquids agents are used to clean the white board | 
 
 
-## Problem definition version 1.3: Design an automated machine which is portable.The machine should be using magnetic dusters and the machine must be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should be 5000 rupees.The outer body of the machine should be made by wooden material so that it provides insulation for the users. The machine performs its task of cleaning the white board within 2 minutes.The machine indicates the end of the task with a buzzer.The machine also uses some cleaning agents to clean the white board. 
+## Problem definition version 1.3: Design an automated machine which is portable.The machine should be easy to maintain and machine must be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should be 5000 rupees.The magnetic dusters must be made used for efficient cleaning.The outer body of the machine should be made by wooden material so that it provides insulation for the users. The machine performs its task of cleaning the white board within 2 minutes.The machine indicates the end of the task with a buzzer.The machine also uses some cleaning agents to clean the white board. 
 
 
 
