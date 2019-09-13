@@ -23,7 +23,7 @@
 |What is mode of operation of machine?|	Automatic|y|  |  |		
 |What is the time taken for the task completion?|Approximately 2 min|  |y|  |	
 |What is the cost of machine?|Rs.5000|  |  |y|
-|Is there any magnetic components in machine |magnetic dusters|y|  |  |		
+|Is there any magnetic components in machine |magnetic cleaners|y|  |  |		
 |Is the machine user friendly?|yes|y|  |  |		
 |Are indicators used in machine?|yes|  |y|	
 |What is the shape of the given machine?|Rectangular|  |  |y|			
@@ -83,9 +83,9 @@
 |2|The shape of the machine should be Rectangular in shape|
 |3|The budget should not exceed Rs.5000|
 |4|The material used for the outer body of the machine must be Wooden material|
-|5|the magnetic dusters are used in cleaning mechanism| 
+|5|the magnetic cleaners are used in cleaning mechanism| 
 
-## Problem definition version 1.2:Design an automated machine which is portable.The machine should be easy to maintain  and the machine must be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should not exceed 5000 rupees.The outer body of the machine should be made by wooden material so that it provides insulation for the users.The magnetic dusters must be made used for efficient cleaning.
+## Problem definition version 1.2:Design an automated machine which is portable.The machine should be easy to maintain  and the machine must be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should not exceed 5000 rupees.The outer body of the machine should be made by wooden material so that it provides insulation for the users.The magnetic cleaners must be made used for efficient cleaning.
 
 ### Establish functions
 
@@ -97,7 +97,7 @@
 |4|some Liquids agents are used to clean the white board | 
 
 
-## Problem definition version 1.3: Design an automated machine which is portable.The machine should be easy to maintain and machine must be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should be 5000 rupees.The magnetic dusters must be made used for efficient cleaning.The outer body of the machine should be made by wooden material so that it provides insulation for the users. The machine performs its task of cleaning the white board within 2 minutes.The machine indicates the end of the task with a buzzer.The machine also uses some cleaning agents to clean the white board. 
+## Problem definition version 1.3: Design an automated machine which is portable.The machine should be easy to maintain and machine must be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should be 5000 rupees.The magnetic cleaners must be made used for efficient cleaning.The outer body of the machine should be made by wooden material so that it provides insulation for the users. The machine performs its task of cleaning the white board within 2 minutes.The machine indicates the end of the task with a buzzer.The machine also uses some cleaning agents to clean the white board. 
 
 
 
