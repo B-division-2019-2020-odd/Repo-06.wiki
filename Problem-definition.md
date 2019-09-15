@@ -24,8 +24,7 @@
 |What is the cost of machine?|Rs.5000|  |  |y|
 |Is there any magnetic components in machine |magnetic cleaners|y|  |  |		
 |Is the machine user friendly?|yes|y|  |  |		
-|Are indicators used in machine?|yes|  |y|	
-|What is the shape of the given machine?|Rectangular|  |  |y|			
+|Are indicators used in machine?|yes|  |y|				
 |Is the machine portable|Portable| y|	
 |Any liquid agents used|cleaning liquids|  |y|
 |what task is performed by the machine|cleaning the white board|  |y| |
@@ -34,10 +33,9 @@
 |Sl.no|Observation from survey|requirements|  
 |--|------|-----|
 |1|Cost of the machine|Rs.5000|
-|2|Shape of the machine|Rectangular|
-|3|Size of the machine|2*0.5 feet|
-|4|Mode of operation|Automatic|
-|5|Mobility of the machine|Portable|
+|2|Size of the machine|2*0.5 feet|
+|3|Mode of operation|Automatic|
+|4|Mobility of the machine|Portable|
 
  ### Identifying clients objectives
 
@@ -63,9 +61,7 @@
 |--|-----|
 |1|Automatic|
 |2|Portable|
-|3|magnetic dusters|
-|4|User friendly| 
-
+|3|User friendly| 
 
 
 ## Problem version 1.1: Design an automated machine which is portable.The machine should be easily maintainable and must be user friendly.
@@ -75,9 +71,8 @@
 |Sl. no|Constraints|
 |--|----|
 |1|The machine size is 2*0.5 feet|
-|2|The shape of the machine should be Rectangular in shape|
-|3|The budget should not exceed Rs.5000|
-|4|the magnetic dusters are used in cleaning mechanism| 
+|2|The budget should not exceed Rs.5000|
+|3|the magnetic dusters are used in cleaning mechanism| 
 
 ## Problem definition version 1.2:Design an automated machine which is portable.The machine should be easy to maintain  and the machine must be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should not exceed 5000 rupees.The magnetic dusters must be made used for efficient cleaning.
 
