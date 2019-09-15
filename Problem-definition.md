@@ -86,7 +86,7 @@
 |4|Machine can clean the white board in different speed levels|
 |5|Machine works by remote control or bluetooth|
 
-## Problem definition version 1.3: Design an automated machine which is portable.The machine should be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should be 5000 rupees.The magnetic dusters are used.The machine performs its task of cleaning the white board within 2 minutes.The machine indicates the end of the task with a buzzer.The machine also uses liquid cleaning agents to clean the white board.Machine can clean the white board in different speed levels. Machine works by remote control or bluetooth.
+## Problem definition version 1.3: Design an automated machine which is portable.The machine should be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should be 5000 rupees.The magnetic dusters are used.The machine performs its task of cleaning the white board within 2 minutes.The machine indicates the end of the task with a buzzer.The machine also uses liquid cleaning agents to clean the white board. The white board can be cleaned in different speed levels and works by remote control or bluetooth.
 
 
 
