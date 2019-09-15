@@ -26,7 +26,7 @@
 |Is the machine user friendly?|yes|y|  |  |		
 |Are indicators used in machine?|yes|  |y|				
 |Is the machine portable|Portable| y|	
-|Any liquid agents used|cleaning liquids|  |y|
+|Any liquid agents used?|cleaning liquids|  |y|
 |what task is performed by the machine|cleaning the white board|  |y| |
 
 
@@ -74,7 +74,7 @@
 |2|The budget should not exceed Rs.5000|
 |3|the magnetic dusters are used in cleaning mechanism| 
 
-## Problem definition version 1.2:Design an automated machine which is portable.The machine should be easy to maintain  and the machine must be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should not exceed 5000 rupees.The magnetic dusters must be made used for efficient cleaning.
+## Problem definition version 1.2:Design an automated machine which is portable.The machine should be easy to maintain  and the machine must be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should not exceed 5000 rupees.The magnetic dusters are used for efficient cleaning.
 
 ### Establish functions
 
@@ -83,9 +83,10 @@
 |1|The machine cleans the white board in 2 min| 
 |2|Buzzer is used to indicate the completion of the task|
 |3|some Liquids cleaning agents are used to clean the white board | 
+|4|Machine can clean the white board in different speed levels|
+|5|Machine works by remote control or bluetooth|
 
-
-## Problem definition version 1.3: Design an automated machine which is portable.The machine should be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should be 5000 rupees.The magnetic dusters are used.The machine performs its task of cleaning the white board within 2 minutes.The machine indicates the end of the task with a buzzer.The machine also uses liquid cleaning agents to clean the white board. 
+## Problem definition version 1.3: Design an automated machine which is portable.The machine should be user friendly.The shape and size of the machine should be rectangular and 2*0.5 feet respectively. The budget of the machine should be 5000 rupees.The magnetic dusters are used.The machine performs its task of cleaning the white board within 2 minutes.The machine indicates the end of the task with a buzzer.The machine also uses liquid cleaning agents to clean the white board.Machine can clean the white board in different speed levels. Machine works by remote control or bluetooth.
 
 
 
