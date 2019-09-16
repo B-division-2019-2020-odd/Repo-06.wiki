@@ -22,7 +22,7 @@
 |What is mode of operation of machine?|	Automatic|y|  |  |		
 |What is the time taken for the task completion?|Approximately 2 min|  |y|  |	
 |What is the cost of machine?|Rs.5000|  |  |y|
-|Is there any magnetic components in machine |magnetic cleaners|y|  |  |		
+|Is there any magnetic components in machine |magnetic cleaners|  |  |y|		
 |Is the machine user friendly?|yes|y|  |  |		
 |Are indicators used in machine?|yes|  |y|				
 |Is the machine portable|Portable| y|	
