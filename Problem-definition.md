@@ -76,10 +76,10 @@
 |--|----|
 |1|The machine size is 2*0.5 feet|
 |2|The budget should not exceed Rs.5000|
-|3|the magnetic dusters are used in cleaning mechanism| 
+|3|the magnetic cleaning are used for cleaning| 
 |4|it cleans only white board|
 
-## Problem definition version 1.2:Design an automated machine which is portable.The machine should be rugged and the machine must be user friendly.The size of the machine should 2*0.5 feet. The budget of the machine should not exceed 5000 rupees.The magnetic dusters are used for cleaning.
+## Problem definition version 1.2:Design an automated machine which is portable.The machine should be rugged and the machine must be user friendly.The size of the machine should 2*0.5 feet. The budget of the machine should not exceed 5000 rupees.The magnetic cleaners are used for cleaning.It cleans white board only. 
 
 ### Establish functions
 
@@ -92,7 +92,7 @@
 |5|Machine is remote controlled|
 
 
-## Problem definition version 1.3: Design an automated machine which is portable.The machine should be user friendly and rugged.The size of the machine should be 2*0.5 feet . The budget of the machine should be 5000 rupees.The magnetic dusters are used.The machine performs its task  within 2 minutes.The machine indicates the end of the task with a buzzer.The machine uses liquid cleaning agents to clean the white board. The white board can be cleaned at different speed levels and  is remote controlled.
+## Problem definition version 1.3: Design an automated machine which is portable.The machine should be user friendly and rugged.The size of the machine should be 2*0.5 feet . The budget of the machine should be 5000 rupees.The magnetic cleaners are used. It cleans white board only. The machine performs its task  within 2 minutes.The machine indicates the end of the task with a buzzer.The machine uses liquid cleaning agents to clean the white board. The white board can be cleaned at different speed levels and  is remote controlled.
 
 
 
