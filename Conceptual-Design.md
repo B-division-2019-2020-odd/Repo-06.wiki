@@ -4,12 +4,14 @@ Design an automated machine which is portable.The machine should be user friendl
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/black%20box%20paint%20(2).png?raw=true)
 
-## GLASS BOX
+## GLASS BOX REPRESENTATION
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Glass%20box%20paint.png?raw=true)
 
 ## FUNCTION TREE
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/functional%20tree%20paint.png?raw=true)
+
+
 ### Morphological Chart
 |Functions|Mean  1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
@@ -18,3 +20,9 @@ Design an automated machine which is portable.The machine should be user friendl
 |Liquid agents|Bleaching powder|comet|isopropyl alcohol|Vinegar|
 |Speed Control|Gear control|Non gear machine|Ardunio  control|Friction in system parts|
 |Remote Control|switch|wi-fi|Bluetooth|Remote access|
+
+
+## CONCEPTS
+
+
+
