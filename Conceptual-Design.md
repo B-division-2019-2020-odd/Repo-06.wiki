@@ -1,5 +1,4 @@
-#Morphological Chart
-
+### Morphological Chart
 Functions  Mean  1  Mean 2  Mean 3  Mean 4
 Cleaners  Wiper Magnetic duster Cloth Sponge
 Indicators Buzzer Light Vibrations Digital display
