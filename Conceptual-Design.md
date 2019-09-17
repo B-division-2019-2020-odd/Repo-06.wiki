@@ -1,4 +1,8 @@
 #Morphological Chart
 
-Functions  Mean1  Mean2  Mean3  Mean4
-Cleaners  Wiper Magnetic duster 
+Functions  Mean  1  Mean 2  Mean 3  Mean 4
+Cleaners  Wiper Magnetic duster Cloth Sponge
+Indicators Buzzer Light Vibrations Digital display
+Liquid agents Bleaching powder Foam W.B.Cleaners Vinegar
+Speed Control Gear control Non gear machine Aurdino  control Friction in system parts
+Remote Control switch wi-fi Bluetooth Remote access
