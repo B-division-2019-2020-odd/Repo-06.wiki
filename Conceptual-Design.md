@@ -7,6 +7,9 @@ Design an automated machine which is portable.The machine should be user friendl
 ## GLASS BOX
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Glass%20box%20paint.png?raw=true)
 
+## FUNCTION TREE
+
+![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/functional%20tree%20paint.png?raw=true)
 ### Morphological Chart
 |Functions|Mean  1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
