@@ -24,5 +24,5 @@ Design an automated machine which is portable.The machine should be user friendl
 
 ## CONCEPTS
 
-
+![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20190916-WA0016.jpg?raw=true)
 
