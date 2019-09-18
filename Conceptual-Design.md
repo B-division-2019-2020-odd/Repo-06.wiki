@@ -4,9 +4,9 @@ Design an automated machine which is portable.The machine should be user friendl
 |Inputs|Outputs|
 |----|----|
 |Energy|Heat
-|Spray|Liquid|
-|Data|Mechanical Energy|
-|Material|Cleaned white board|
+|spray|Mechanical Energy|
+|Data|Cleaned white board|
+
 
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/black%20box%20paint%20(2).png?raw=true)
