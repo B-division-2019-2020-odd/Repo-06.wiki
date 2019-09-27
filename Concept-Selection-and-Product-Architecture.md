@@ -24,7 +24,7 @@
 ##  Justification:
 
 |Design idea no.|    Objective      |    Score given     |   Justification  |
-|-|--|-|---------------|
+||--|-|---------------|
 | |Automatic| |
 |1|Portable| |
 | |Rugged| |
