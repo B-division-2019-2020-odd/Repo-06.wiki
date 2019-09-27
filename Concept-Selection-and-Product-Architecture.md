@@ -30,15 +30,18 @@
 | |Rugged| |
 | |User friendly| |
 | |  | |  
+| |  | |
 | |Automatic| |
 |2|Portable| |
 | |Rugged| |
 | |User friendly|  |
 | |  | |
+| |  | |
 | |Automatic|
 |3|Portable|
 | |Rugged|
 | |User friendly|
+| |  | |
 | |  | |
 | |Automatic|
 |4|Portable|
