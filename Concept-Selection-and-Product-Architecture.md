@@ -28,7 +28,7 @@ Justification:
 | 1|Portable| |
 |  |Rugged| |
 |  |User friendly| |
-
+|  |   |  |  
 |  |Automatic| |
 |2 |Portable| |
 |  |Rugged| |
