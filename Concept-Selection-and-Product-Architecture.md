@@ -7,16 +7,17 @@ Weightage for objectives
 |Rugged|2|
 |User friendly|1|
 
-PUGH Chart|
+PUGH Chart
+
 |Objectives|Design Idea 1|Design Idea 2|Design 3|Design Idea 4|
 |----|---|---|---|---|
-|Automatic| | | | |
-|Portable| | | | |
-|Rugged| | | | |
-|User friendly| | | | |
-|+Score| | | | |
-|-Score| | | | |
-|Total| | | | |
+|Automatic| 
+|Portable| 
+|Rugged|  
+|User friendly| 
+|+Score| 
+|-Score| 
+|Total| 
 
 The best concept selected in Design Idea 
 
