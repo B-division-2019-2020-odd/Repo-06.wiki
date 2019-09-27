@@ -43,7 +43,7 @@ Concept 3
 
 CONCEPT 4
 
-![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20190916-WA0018.jpg?raw=true)
+
 
 
 
