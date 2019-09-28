@@ -2,10 +2,10 @@
 
 |Objectives|Weightage|
 |-----|-----|
-|Automatic|4|
-|Potable|3|
-|Rugged|2|
-|User friendly|1|
+|Automatic|10|
+|Potable|8|
+|Rugged|6|
+|User friendly|4|
 
 ## PUGH Chart
 
