@@ -11,13 +11,13 @@
 
 |Objectives|Design Idea 1|Design Idea 2|Design 3|Design Idea 4|
 |----|---|---|---|---|
-|Automatic| 
-|Portable| 
-|Rugged|  
-|User friendly| 
-|+Score| 
-|-Score| 
-|Total|
+|Automatic|+|+|Datum|+|
+|Portable|++|-|Datum|-| 
+|Rugged|0|++|Datum|++|  
+|User friendly|++|+|Datum|-| 
+|+Score|34|26|Datum|22| 
+|-Score|0|8|Datum|8| 
+|Total|34|18|--|10|
  
 ### The best concept selected in Design Idea 
 
