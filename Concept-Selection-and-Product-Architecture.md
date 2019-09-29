@@ -48,8 +48,26 @@
 | |Rugged|
 | |User friendly|
 
-Selected design
+## Selected design
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20190917-WA0027.jpg?raw=true)
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(9).png?raw=true)
+
+
+## List of Functions Sub Functions
+
+
+1.Task.
+        1.cleans the white board.
+        2.Indication of power supply.
+2.Indicator.
+        1.task completion buzzer.
+3.Liquid spray
+        1.spray the liquid
+4.Speed controller
+        1. Arduino control
+5.Remote access
+        1.Remote control.
+        2.Bluetooth  
+        
