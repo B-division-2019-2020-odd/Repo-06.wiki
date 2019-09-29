@@ -19,7 +19,7 @@
 |-Score|0|8|Datum|8| 
 |Total|40|18|--|10|
  
-### The best concept selected is ### Design Idea.1
+### The best concept selected is : "Design Idea.1".
 
 ##  Justification:
 
