@@ -50,6 +50,6 @@
 
 Selected design
 
-
+![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20190917-WA0027.jpg?raw=true)
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(9).png?raw=true)
