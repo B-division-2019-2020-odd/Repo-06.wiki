@@ -53,27 +53,28 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20190917-WA0027.jpg?raw=true)
 
 # Clustering of sub-functions in to subsystem
-![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(103).png?raw=true)
+
 
 
 
 ## List of Functions Sub Functions
-
-
-## 1.Task.
-        
-a.cleans the white board.
+ 
+## 1.Indicators.
        
- b.Indication of power supply.
-
-## 2.Indicator.
-       
- a.task completion buzzer.
+ a.indication of power supply.
 
 
-## 3.Liquid spray.
+## 2.Liquid spray.
         
 a.spray the liquid.
+
+
+
+## 3.Task completion.
+        
+ a.cleans the white board.
+       
+ b.Indication of power supply.
 
 
 ## 4.Speed controller.
@@ -113,11 +114,29 @@ geometrical dimenstions,degrees of freedom,tolerance,and constraints that must b
 
 ## System interaction chart
 
-|Interactions|Task|Indicators|Liquid sprays|Speed controller|Remote access|
-|--|--|--|--|--|--|
-|Data interactions|0|1|0|1|1|
-|Energy interactions|1|0|1|0|0|
-|Spartial interactions|1|0|1|0|0|
-|Material interactions|1|0|1|0|0|
- 
+
+### power supply
+
+
+|Interactions|system process|task completion|
+|--|--|--|
+|Data interactions|1  | 1 |  
+|Energy interactions| 1 | 0 | 
+|Material interactions|1  | 1 |
+
+### system process
+
+|interactions||power supply|task completion|
+|--|--|--|
+|Data interactions| 1 | 1|  
+|energy interaction| 1| 0 |
+|Material interaction| 0 | 1| 
+
+### task completion
+
+|interactions|power supply|system process|
+|--|--|--|
+|Data interactions| 1 | 1 |
+|energy interaction|0  | 1 |
+|Material interaction| 0 | 1 |
         
