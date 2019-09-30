@@ -5,14 +5,18 @@
 
 ## Need statement: white board cleaner
 
-## Clients:  
-### Kushal  
- ### Sharanbasappa
+
+
+## Clients: BVB EXPLORATION TEAM  
+ 
 
 
 ## Designers:  
- ### Lingakshi 
-   ### Tanvi
+  ### Lingakshi 
+  ###   Tanvi
+  ###   kushal
+  ###   sharanabasava
+
 
 ## Users:Company employees
 
@@ -85,7 +89,7 @@
 
 |Sl.no|functions|
 |--|----|
-|1|The machine cleans the white board in 2 min| 
+|1|The machine cleans the white board in 4 min| 
 |2|Buzzer is used to indicate the completion of the task|
 |3|some Liquids cleaning agents are used to clean the white board | 
 |4|Machine can clean the white board at different speed levels|
