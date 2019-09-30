@@ -25,15 +25,15 @@
 
 |Design idea no.|    Objective      |    Score given     |   Justification  |
 |-|--|-|---------------|
-|1|Automatic|10|Device is automatically operated |
-| |Portable|16|Easy to be carried|
-| |Rugged|6|Rugged in Nature as gear system is used|
-| |User-friendly|8|Easy to use |
+|1|Automatic|10|Device is automatically operated.|
+| |Portable|16|Easy to be carried and quick installation|
+| |Rugged|6|Rugged in Nature |
+| |User-friendly|8|Easy to use because of its remote access|
 | |  | |  
 | |  | |
 |2|Automatic|10|Automatic operated|
 | |Portable|-8|Not easily portable because belt system cannot be replaced frequently|
-| |Rugged|12| More Rugged in Nature as belt is durable|
+| |Rugged|12| More Rugged in Nature as belt is durable and there is chance of sliping of belt from the shaft|
 | |User friendly|4| Bit easier to use|
 | |  | |
 | |  | |
@@ -45,8 +45,8 @@
 | |  | |
 |4|Automatic|10|Automatically operated|
 | |Portable|-8|Not easily Portable because setting up a device is difficult|
-| |Rugged|12|Rugged in Nature|
-| |User friendly|-4|it produces noise|
+| |Rugged|12|much more Rugged in Nature than required because of use lead screw mechanism |
+| |User friendly|-4|it is not user-friendly as it produces noise|
 
 ## Selected design
 
