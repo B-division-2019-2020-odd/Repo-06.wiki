@@ -32,8 +32,8 @@
 | |  | |  
 | |  | |
 |2|Automatic|10|Automatic operated|
-| |Portable|-8|Not easily portable|
-| |Rugged|12| More Rugged in Nature|
+| |Portable|-8|Not easily portable because belt system cannot be replaced frequently|
+| |Rugged|12| More Rugged in Nature as belt is durable|
 | |User friendly|4| Bit easier to use|
 | |  | |
 | |  | |
@@ -44,7 +44,7 @@
 | |  | |
 | |  | |
 |4|Automatic|10|Automatically operated|
-| |Portable|-8|Not easily Portable|
+| |Portable|-8|Not easily Portable because setting up a device is difficult|
 | |Rugged|12|Rugged in Nature|
 | |User friendly|-4|it produces noise|
 
