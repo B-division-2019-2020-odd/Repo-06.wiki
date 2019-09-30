@@ -46,7 +46,7 @@
 |4|Automatic|10|Automatically operated|
 | |Portable|-8|Not easily Portable|
 | |Rugged|12|Rugged in Nature|
-| |User friendly|-4|Not User-friendly|
+| |User friendly|-4|it produces noise|
 
 ## Selected design
 
