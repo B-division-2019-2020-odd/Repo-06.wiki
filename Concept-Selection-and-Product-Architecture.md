@@ -126,11 +126,11 @@ geometrical dimenstions,degrees of freedom,tolerance,and constraints that must b
 
 ### system process
 
-|interactions||power supply|task completion|
+|interactions|power supply|task completion|
 |--|--|--|
-|Data interactions| 1 | 1|  
-|energy interaction| 1| 0 |
-|Material interaction| 0 | 1| 
+|Data interactions|1|1|  
+|energy interaction|1|0|
+|Material interaction|0|1| 
 
 ### task completion
 
