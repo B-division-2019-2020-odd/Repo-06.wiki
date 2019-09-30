@@ -11,9 +11,14 @@ The exiting solutions for the given problem
 There are many white board cleaners available in market. The need for this technology is increasing gradually
 The number of the white board cleaners are of many types. They include moving rover cleaners, automated machines connected to the boards and operated by dc motors and Arduino boards.List of some exiting solutions available:
 
-[exixting solutions 1](https://youtu.be/bvh4y4ZNDPU),
+[existing solutions 1](https://youtu.be/bvh4y4ZNDPU),
+
 [existing solutions 2](https://youtu.be/j5ORpB_jUCE),
+
+
 [existing solution 3](https://youtu.be/33xe1fA8GNg),
+
+
 [existing solution 4](https://youtu.be/4jIA8XpImTQ)
 
 Back ground of the project:The system is designed in a way that it can clean both black board as well as white board. In this the duster is very long and placed vertically with the white board. The duster is connected across the wheels across both the ends. These wheels move by the mechanical action of an D.C motor and as the duster moves to and fro of the white board and cleans it. This device also has 2 surfaces one is for rough surface and the other for white board cleaning includes the instruments like sensors, indicators and an flip mechanical component that is used to flip the duster on basis of board its cleaning. The cleaning process takes less than 10 seconds for completion of the process.the materials required are many. Some of the materials are as follows:
@@ -43,8 +48,14 @@ Back ground of the project:The system is designed in a way that it can clean bot
 
 ###  sources of the information
 [source 1](https://youtu.be/33xe1fA8GNg),
+
+
 [source 2](https://youtu.be/gXCEqz8pzOg),
+
+
 [source 3](https://youtu.be/4jIA8XpImTQ),
+
+
 [source 4](www.ijariit.com.)
 
 ## Conclusions: 
