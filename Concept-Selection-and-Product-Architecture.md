@@ -93,4 +93,31 @@ a. Arduino control.
 
 
 ## System interactions 
+
+
+## Material interactions
+
+solids,liquids and gases that flow from one subsystem to another.
+
+## Energy interactions
+
+Energies that must be transmitted or shielded between sub systems.
+
+## Data interactions
+
+signals(beep,blink etc)that must be processed from one sub system to another.
+
+## Spartial arrangements
+
+geometrical dimenstions,degrees of freedom,tolerance,and constraints that must be maintained between sub systems.
+
+## System interaction chart
+
+|Interactions|Task|Indicators|Liquid sprays|Speed controller|Remote access|
+|--|--|--|--|--|--|
+|Data interactions|0|1|0|1|1|
+|Energy interactions|1|0|1|0|0|
+|Spartial interactions|1|0|1|0|0|
+|Material interactions|1|0|1|0|0|
+ 
         
