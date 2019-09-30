@@ -27,8 +27,8 @@
 |-|--|-|---------------|
 |1|Automatic|10|Device is automatically operated |
 | |Portable|16|Easy to be carried|
-| |Rugged|6|Rugged in Nature|
-| |User-friendly|8|Easy to use|
+| |Rugged|6|Rugged in Nature as gear system is used|
+| |User-friendly|8|Easy to use |
 | |  | |  
 | |  | |
 |2|Automatic|10|Automatic operated|
