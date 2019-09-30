@@ -11,13 +11,13 @@
 
 |Objectives|Design Idea 1|Design Idea 2|Design 3|Design Idea 4|
 |----|---|---|---|---|
-|Automatic|+|+|Datum|+|
+|Automatic|0|0|Datum|0|
 |Portable|++|-|Datum|-| 
 |Rugged|+|++|Datum|++|  
 |User friendly|++|+|Datum|-| 
-|+Score|40|26|Datum|22| 
+|+Score|30|16|Datum|12| 
 |-Score|0|8|Datum|8| 
-|Total|40|18|--|10|
+|Total|30|8|--|4|
  
 ### The best concept selected is : "Design Idea.1".
 
@@ -25,13 +25,13 @@
 
 |Design idea no.|    Objective      |    Score given     |   Justification  |
 |-|--|-|---------------|
-|1|Automatic|10|Device is automatically operated.|
+|1|Automatic|0|Device is automatically operated.|
 | |Portable|16|Easy to be carried and quick installation|
 | |Rugged|6|Rugged in Nature |
-| |User-friendly|8|Easy to use because of its remote access|
+| |User-friendly|8|Easy to use because of its remote access and battery operated|
 | |  | |  
 | |  | |
-|2|Automatic|10|Automatic operated|
+|2|Automatic|0| device is Automatically operated|
 | |Portable|-8|Not easily portable because belt system cannot be replaced frequently|
 | |Rugged|12| More Rugged in Nature as belt is durable and there is chance of sliping of belt from the shaft|
 | |User friendly|4| Bit easier to use|
@@ -43,7 +43,7 @@
 | |User friendly|Datum|
 | |  | |
 | |  | |
-|4|Automatic|10|Automatically operated|
+|4|Automatic|0|Device is Automatically operated|
 | |Portable|-8|Not easily Portable because setting up a device is difficult|
 | |Rugged|12|much more Rugged in Nature than required because of use lead screw mechanism |
 | |User friendly|-4|it is not user-friendly as it produces noise|
