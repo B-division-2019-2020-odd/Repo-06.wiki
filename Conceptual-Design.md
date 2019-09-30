@@ -15,10 +15,9 @@ Design an automated machine which is portable.The machine should be user friendl
 
 ## FUNCTION TREE
 
-![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(23).png?raw=true)
 
 ## GLASS BOX REPRESENTATION
-![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Glass%20box%20paint.png?raw=true)
+
 
 
 ### Morphological Chart
@@ -32,16 +31,24 @@ Design an automated machine which is portable.The machine should be user friendl
 
 
 ## CONCEPTS
+
+
 CONCEPT 1
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20190917-WA0027.jpg?raw=true)
+
+
 Concept 2
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20190917-WA0028.jpg?raw=true)
+
+
 Concept 3
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/20190927_115446.jpg?raw=true)
 
 CONCEPT 4
+
+
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20190928-WA0013.jpg?raw=true)
 
 
