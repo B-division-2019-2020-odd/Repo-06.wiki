@@ -17,7 +17,7 @@
 ### The machine also contains the mechanism box which is almost the heart of the machine. The mechanism box’s is made up of the aclarylic sheets which is used to made the inner surface soft so that the mechanism part of the machine moves more efficiently on the surface of the box. 
 ### The spray is made up of the motor. The mechanism of the spray is as simple.it follows the water pump mechanism the data to ON the motor and OFF the motor is given by aurdino.
 ### The white board cleaner machine
-There are 4 sprints (4 main subsystems)
+### There are 4 sprints (4 main subsystems)
 ### The 4 main sub divisions are :
 ### Wipers
 ### Mechanism box
