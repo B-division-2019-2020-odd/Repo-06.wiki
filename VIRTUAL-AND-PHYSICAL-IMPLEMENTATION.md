@@ -23,5 +23,10 @@
 ![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(8).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(8).png?raw=true)
 
 
+## MOTOR SIZING
 ![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(167).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(167).png?raw=true)
+
+
+## BATTERY SIZING
+![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(168).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(168).png?raw=true)
 
