@@ -3,6 +3,8 @@ The white board cleaner is an automated device which can clean the white board e
 The objective of developing this machine is its access ability. This device can be operated with the given range from any position. The main motto of this machine is converting human work into the machine work as we all know that the future is more exiting and there is need for the automated systems into the market so to enhance that the concept of the white board cleaner was brought. Not only this there are many automated systems designed under PBL.
 
 ### Overview of our machine:
+***
+
 The machine is portable.
 The machine is automatically operated using MIT app.
 The machine has n privilege even of working in night time because of the flash provided to it.
