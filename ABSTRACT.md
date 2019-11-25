@@ -1,8 +1,8 @@
 # White board cleaner machine.
-# The white board cleaner is an automated device which can clean the white board efficiently.
-The objective of developing this machine is its access ability. This device can be operated with the given range from any position. The main motto of this machine is converting human work into the machine work as we all know that the future is more exiting and there is need for the automated systems into the market so to enhance that the concept of the white board cleaner was brought. Not only this there are many automated systems designed under PBL.
+### The white board cleaner is an automated device which can clean the white board efficiently.
+### The objective of developing this machine is its access ability. This device can be operated with the given range from any position. The main motto of this machine is converting human work into the machine work as we all know that the future is more exiting and there is need for the automated systems into the market so to enhance that the concept of the white board cleaner was brought. Not only this there are many automated systems designed under PBL.
 
-## Overview of our machine:
+# Overview of our machine:
 
 ### The machine is portable.
 ### The machine is automatically operated using MIT app.
@@ -18,7 +18,7 @@ The objective of developing this machine is its access ability. This device can 
 ### The spray is made up of the motor. The mechanism of the spray is as simple.it follows the water pump mechanism the data to ON the motor and OFF the motor is given by aurdino.
 ### The white board cleaner machine
 There are 4 sprints (4 main subsystems)
-The 4 main sub divisions are :
+### The 4 main sub divisions are :
 ### Wipers
 ### Mechanism box
 ### Aurdino control
