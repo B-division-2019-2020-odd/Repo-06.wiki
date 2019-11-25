@@ -6,7 +6,7 @@
 
 ### The machine is portable.
 ### The machine is automatically operated using MIT app.
-### The machine has n privilege even of working in night time because of the flash provided to it.
+### The machine has a privilege even of working in night time because of the flash provided to it.
 ### It has an automated spray system.
 ### It can be easily carried from one place to another using a wheeled stand provided to it.
 
