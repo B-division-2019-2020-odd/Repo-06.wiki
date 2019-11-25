@@ -11,13 +11,24 @@
 ### It can be easily carried from one place to another using a wheeled stand provided to it.
 
 # Task efficiency of the machine
+
+
 ### The task performed by the machine is very much efficient enough that by just controlling on the MIT app you can access the working of your system.
+
 ### The machine working follows a quick return mechanism and there is an automated spray in it which spray when required and helps in cleaning of the white board.
+
 ### The machine’s mechanism is controlled by set of 4 gears. Each wiper is moved by the use of the 2 gears. The gears are made up of nylon, plastic material.
+
 ### The machine also contains the mechanism box which is almost the heart of the machine. The mechanism box’s is made up of the aclarylic sheets which is used to made the inner surface soft so that the mechanism part of the machine moves more efficiently on the surface of the box. 
+
 ### The spray is made up of the motor. The mechanism of the spray is as simple.it follows the water pump mechanism the data to ON the motor and OFF the motor is given by aurdino.
+
+
 ### The white board cleaner machine
+
+
 ### There are 4 sprints (4 main subsystems)
+
 ### The 4 main sub divisions are :
 ### Wipers
 ### Mechanism box
