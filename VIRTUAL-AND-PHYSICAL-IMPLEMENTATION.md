@@ -42,4 +42,4 @@
 |7|rack and pinion|    |
 |8|DC Motors|     |
 |9|Bolts|    |
-||10|U Clamp|     |
+|10|U Clamp|     |
