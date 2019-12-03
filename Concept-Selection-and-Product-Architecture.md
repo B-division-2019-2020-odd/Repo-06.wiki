@@ -87,6 +87,7 @@ a. Arduino control.
  b.Bluetooth control.  
 
 ## Component hierarchy v/s Function tree
+![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(181).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(181).png?raw=true)
 
 
 
