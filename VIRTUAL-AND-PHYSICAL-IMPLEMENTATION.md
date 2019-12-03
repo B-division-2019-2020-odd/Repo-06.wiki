@@ -39,7 +39,7 @@
 |4|screws|    |   |
 |5|Nuts |    |   |
 |6|Aluminium angle|   |   |
-|7|rack and pinion|    |   |
+|7|Rack and pinion|    |   |
 |8|DC Motors|     |    |
 |9|Bolts|    |   |
 |10|U Clamp|     |    |
