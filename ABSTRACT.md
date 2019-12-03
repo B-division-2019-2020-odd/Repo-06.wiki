@@ -16,9 +16,9 @@ The machine’s mechanism is controlled by set of 2 gears. Each wiper is moved b
 The white board cleaner machine
 
 
-## There are 4 sprints (4 main subsystems)
+## There are 3 sprints (4 main subsystems)
 
-### The 4 main sub divisions are:
+### The 3 main sub divisions are:
 
 
 ### Wipers: They are generally made up of the foam sheet and there is a sponge stick on it. The rough material like a matty surface is placed on the sponge in this way the wiper is made by combining all the layers.
