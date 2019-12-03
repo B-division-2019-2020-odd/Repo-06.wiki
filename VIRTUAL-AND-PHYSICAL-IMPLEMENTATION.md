@@ -31,5 +31,15 @@
 
 ## BILL OF MATERIALS
 
-
-
+|SL.NO|NAME OF THE CONSUMABLE|SPECIFICATION AND QUANTITY|
+|--|-----|---|
+|1|Foam sheet|       |
+|2|Acrylic Sheet|    |
+|3|L Clamp|     |
+|4|screws|    |
+|5|Nuts |    |
+|6|Aluminium angle|   |
+|7|rack and pinion|    |
+|8|DC Motors|     |
+|9|Bolts|    |
+||10|U Clamp|     |
