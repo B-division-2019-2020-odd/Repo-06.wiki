@@ -9,18 +9,15 @@ Design an automated machine which is portable.The machine should be user friendl
 
 
 
-![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/black%20box%20paint%20(2).png?raw=true)
 
 
 
 ## FUNCTION TREE
 
 
-![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(109).png?raw=true)
 
 ## GLASS BOX REPRESENTATION
 
-![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(108).png?raw=true)
 
 
 ### Morphological Chart
