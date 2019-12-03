@@ -30,7 +30,6 @@
 |Is the machine user friendly?|yes|y|  |  |		
 |Are indicators used in machine?|yes|  |y|				
 |Is the machine portable|Portable| y|	
-|Any liquid agents used?|cleaning liquids|  |y|
 |what task is performed by the machine|cleaning the white board|  |y| |
 |Does it cleans only white board|yes|  |  |y|
 |Is the machine rugged|yes|y|  |  |
@@ -90,8 +89,7 @@
 |Sl.no|functions|
 |--|----|
 |1|The machine cleans the white board in 4 min| 
-|2|Buzzer is used to indicate the completion of the task|
-|3|some Liquids cleaning agents are used to clean the white board | 
+|2|Indication of power supply|
 |4|Machine can clean the white board at different speed levels|
 |5|Machine is remote controlled|
 
