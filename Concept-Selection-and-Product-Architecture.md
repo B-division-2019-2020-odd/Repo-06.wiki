@@ -62,20 +62,12 @@
  a.indication of power supply.
 
 
-## 2.Liquid spray.
-        
-a.spray the liquid.
-
-
-
-## 3.Task completion.
+## 2.Task completion.
         
  a.cleans the white board.
        
- b.Indication of power supply.
 
-
-## 4.Speed controller.
+## 3.Speed controller.
         
 a. Arduino control.
 
