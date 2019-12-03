@@ -19,9 +19,7 @@ The white board cleaner machine
 ## There are 4 sprints (4 main subsystems)
 
 ### The 4 main sub divisions are:
-Wipers
-## Mechanism (Rack and pinion)
-### Aurdino control
+
 
 ### Wipers: They are generally made up of the foam sheet and there is a sponge stick on it. The rough material like a matty surface is placed on the sponge in this way the wiper is made by combining all the layers.
 
