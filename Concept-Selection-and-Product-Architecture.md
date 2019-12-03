@@ -88,7 +88,7 @@ a. Arduino control.
 
 ## Component hierarchy v/s Function tree
 
-![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(100).png?raw=true)
+![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(173).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(173).png?raw=true)
 
 
 ## System interactions 
