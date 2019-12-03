@@ -28,3 +28,8 @@
 ## BATTERY SIZING
 ![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(168).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(168).png?raw=true)
 
+
+## BILL OF MATERIALS
+
+
+
