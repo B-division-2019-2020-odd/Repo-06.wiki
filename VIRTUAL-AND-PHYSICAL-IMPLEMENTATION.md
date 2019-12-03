@@ -5,7 +5,6 @@
 
 ### SUBSYSTEM 2 - 
 
-### SUBSYSTEM 3 - WIPERS
 ![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(164).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(164).png?raw=true)
 
 ### ASSEMBLY
