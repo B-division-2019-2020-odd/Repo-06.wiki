@@ -1,6 +1,6 @@
-## Subsystem 1 name-wiper
+## Subsystem 1 name- WIPER
 
-### Fabrication plan
+## Fabrication plan:
 
 ### Materials used:   cardboard sheet
                  sponge(cleaning material)
@@ -15,7 +15,7 @@
 ## Image of the subsystem 1:
 
 
- ## Subsystem 2 name- Assembly
+ ## Subsystem 2 name-ASSEMBLY
 
 
  ## Fabrication plan
