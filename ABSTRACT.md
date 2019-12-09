@@ -25,8 +25,6 @@ The machine’s mechanism is controlled by set of 2 gears. Each wiper is moved b
 The white board cleaner machine
 
 
-## There are 3 sprints (4 main subsystems)
-
 
 ### The 3 main sub divisions are:
 
