@@ -68,5 +68,6 @@
 ###   }}
 
 ##  Image of the subsystem 2:
+![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/20191204_145330.jpg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/20191204_145330.jpg?raw=true)
 
  
