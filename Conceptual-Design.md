@@ -30,22 +30,22 @@ Design an automated machine which is portable.The machine should be user friendl
 |Remote Control|switch|wi-fi|Bluetooth|Remote access|
 
 
-## CONCEPTS
+## DESIGN
 
 
-CONCEPT 1
+DESIGN 1
 
 
-Concept 2
+DESIGN 2
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20190917-WA0028.jpg?raw=true)
 
 
-Concept 3
+DESIGN 3
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/20190927_115446.jpg?raw=true)
 
-CONCEPT 4
+DESIGN 4
 
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20190928-WA0013.jpg?raw=true)
