@@ -2,8 +2,9 @@
 
 ## Fabrication plan:
 
-### Materials used:   ### cardboard sheet
-###                      sponge(cleaning material)
+## Materials used:  
+###  1.cardboard sheet
+###                    2.  sponge(cleaning material)
                    
 
 
@@ -21,7 +22,8 @@
  ## Fabrication plan
 
 
-### Materials used: DC Motors(30 rpm each),Relays,Arduino 2560,wipers,Radium sheets,Thermocol.
+## Materials used: 
+###  DC Motors(30 rpm each),Relays,Arduino 2560,wipers,Radium sheets,Thermocol.
 
 
                
