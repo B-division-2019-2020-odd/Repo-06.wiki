@@ -2,8 +2,8 @@
 
 ## Fabrication plan:
 
-### Materials used:   cardboard sheet
-                 sponge(cleaning material)
+### Materials used:   ### cardboard sheet
+###                      sponge(cleaning material)
                    
 
 
