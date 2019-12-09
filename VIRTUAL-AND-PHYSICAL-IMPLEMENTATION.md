@@ -1,11 +1,12 @@
  # VIRTUAL IMPLEMENTATION
 
-### SUBSYSTEM 1 - 
+### SUBSYSTEM 1 
+### Wiper
 ![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(184).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(184).png?raw=true)
 
-### SUBSYSTEM 2 - 
+### SUBSYSTEM 2 
+### Rack and pinion
 
-![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(164).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(164).png?raw=true)
 
 ### ASSEMBLY
 
@@ -17,7 +18,6 @@
 
 ## FLOW CHART
 
-![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(8).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(8).png?raw=true)
 
 
 ## MOTOR SIZING
@@ -32,18 +32,17 @@
 
 |SL.NO|NAME OF THE CONSUMABLE|SPECIFICATION |QUANTITY|
 |--|-----|---|---|
-|1|Foam sheet|       |  |
-|2|Acrylic Sheet|    |    |
-|3|L Clamp|     |  |
-|4|screws|    |   |
-|5|Nuts |    |   |
-|6|Aluminium angle|   |   |
-|7|Rack and pinion|    |   |
-|8|DC Motors|     |    |
-|9|Bolts|    |   |
-|10|U Clamp|     |    |
-|11|M4 BOLT|   |   |
-|12|Washers|   |   |
-|13|Male to female wires|    |   |
-|14|Cleaning material|   |   |
-|15|Thermocol|  |   |
+|1|Foam sheet|    8 mm   |30 cm*60 cm  |
+|2|Acrylic Sheet|2 mm    | 10 cm*30 cm|
+|3|L Clamp| 1.05    | 5 |
+|4|screws|2    |  20 |
+|5|Nuts |  M4  | 30  |
+|6|Aluminium angle|2   |  6 feet   |
+|7|Rack and pinion|   |  4,2 |
+|8|DC Motors|  30 rpm   |   2 |
+|9|Bolts|  M4  | 30  |
+|10|U Clamp|     |  2  |
+|11|Washers| M4  | 10  |
+|12|Male to female wires|    | 20  |
+|13|Cleaning material| sponge  | 3   |
+|14|Thermocol|  |  60 cm*40 cm |
