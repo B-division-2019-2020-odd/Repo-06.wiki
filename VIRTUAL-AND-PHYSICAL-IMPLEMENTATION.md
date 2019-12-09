@@ -13,8 +13,7 @@
 
 
 ## CIRCUIT DIAGRAM
-
-![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(6).png?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(6).png?raw=true)
+![https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20191209-WA0000.jpg?raw=true](https://github.com/B-division-2019-2020-odd/Repo-06/blob/master/IMG-20191209-WA0000.jpg?raw=true)
 
 ## FLOW CHART
 
