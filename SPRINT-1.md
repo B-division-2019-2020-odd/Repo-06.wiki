@@ -28,7 +28,7 @@
 ## Data interaction: The data is sent to through the bluetooth to the wiper and it moves as the code given to it.
 
 ## Energy interaction: The power is supplied to the motors which cause the wiper to move.
-Program:
+### Program:
     void setup() 
  {
   Serial.begin(9600);
